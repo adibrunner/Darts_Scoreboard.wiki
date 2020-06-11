@@ -1,1 +1,1 @@
-Welcome to the Darts_Scoreboard wiki!
+Sharing camera mounting files to print with a 3D-printer.
